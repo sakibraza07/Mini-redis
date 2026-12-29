@@ -71,3 +71,21 @@ print(r.smembers_key("tags"))   # ['python', 'redis', 'backend']
 Building this project deepened my understanding of how in-memory databases handle data structures, lazy vs. active expiry strategies, and CLI design — all core concepts in backend and systems engineering.
 
 Made with ❤️ by Sakib Raza · Open to SWE internship opportunities
+
+## 🤝 Contributing
+
+Contributions, ideas, and bug reports are welcome!
+
+If you'd like to improve Mini-Redis:
+
+1. Fork the repository.
+2. Create a feature branch.
+3. Make your changes.
+4. Test your changes.
+5. Open a pull request with a clear description.
+
+Feel free to suggest new Redis-inspired commands, performance improvements, or documentation updates.
+
+## 📜 License
+
+This project is licensed under the MIT License.
